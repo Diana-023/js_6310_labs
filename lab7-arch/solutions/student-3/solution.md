@@ -1,0 +1,1 @@
+ссылка на пул реквест: https://github.com/Diana-023/vogue_point_website/pull/3
